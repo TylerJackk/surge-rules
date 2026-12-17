@@ -2,8 +2,8 @@
 # AUTHOR: TylerJackk
 # UPSTREAM: CM
 # REPO: https://github.com/TylerJackk/surge-rules
-# UPDATED: 2026.12.17 09:09:58
-# TOTAL: 7632
+# UPDATED: 2026.12.18 07:13:05
+# TOTAL: 7634
 
 DOMAIN,adobe.io
 DOMAIN,cc-api-data.adobe.io
@@ -7625,6 +7625,8 @@ DOMAIN,h4jjyl5bp.ay6tu.adobestats.io
 DOMAIN,k1szhxltd.u0op6.adobestats.io
 DOMAIN,cib3ho8x.u0op6.adobestats.io
 DOMAIN,rcvyqkyj5xo.h2uqz.adobestats.io
+DOMAIN,l9eyg9e67un.u0op6.adobestats.io
+DOMAIN,kq46ad8gt1s.u0op6.adobestats.io
 DOMAIN-SUFFIX,tonec.com
 DOMAIN-SUFFIX,registeridm.com
 DOMAIN-SUFFIX,internetdownloadmanager.com
