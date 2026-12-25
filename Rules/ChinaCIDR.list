@@ -1,7 +1,7 @@
 # NAME: ChinaCIDR
 # AUTHOR: TylerJackk
 # REPO: https://github.com/TylerJackk/surge-rules
-# UPDATED: 2026.12.25 07:48:52
+# UPDATED: 2026.12.26 07:36:08
 # TOTAL: 5404
 
 IP-CIDR,1.1.8.0/24
